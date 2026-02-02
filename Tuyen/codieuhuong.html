@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bao </title>
+    <style>
+        /* 1. Thiết lập cơ bản */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f4;
+            line-height: 1.6;
+        }
+
+        /* 2. Container của Navbar */
+        .navbar {
+            background-color: #2c3e50;
+            height: 70px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 5%;
+            position: sticky;
+            top: 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            z-index: 1000;
+        }
+
+        /* 3. Logo */
+        .logo {
+            color: #ffffff;
+            font-size: 24px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .logo span {
+            color: #3498db;
+        }
+
+        /* 4. Danh sách Menu */
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-links li {
+            padding: 0 15px;
+        }
+
+        .nav-links a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            position: relative;
+            padding: 5px 0;
+        }
+
+        /* Hiệu ứng gạch chân khi hover */
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: #3498db;
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .nav-links a:hover {
+            color: #3498db;
+        }
+
+        /* 5. Nút kêu gọi hành động (CTA) */
+        .btn-contact {
+            background-color: #3498db;
+            color: white !important;
+            padding: 8px 20px !important;
+            border-radius: 5px;
+        }
+
+        .btn-contact:hover {
+            background-color: #2980b9;
+        }
+
+        /* 6. Responsive (Cho điện thoại) */
+        @media screen and (max-width: 768px) {
+            .nav-links {
+                display: none; /* Tạm ẩn menu trên mobile để làm đơn giản */
+            }
+            .logo {
+                font-size: 20px;
+            }
+        }
+
+   
+}
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">baotuong<span>WEB</span></div>
+        <ul class="nav-links">
+            <li><a href="trangchu.html" class="start-btn"> Trang chủ</a>
+
+
+            <li><a href="kiniem.html" class="start-btn">Kỉ niệm </a></li>
+
+            <li><a href="maisau.html" class="start-btn">Mai sau</a></li>
+
+            <li><a href="trian.html" class="start-btn">Tri ân </a></li>
+
+        </ul>
+    </nav>
+
+    <div style="padding: 50px 5%; height: 2000px;">
+        <img src="trangchu.jpg" alt="Ảnh 1" width="1400"height="1400">
+
+<footer class="footer">
+    <p>© 2026 Thùy-Tuyền :Lớp 12A2</p>
+    <p>Email: tuyen2268@gmail.com</p>
+    <p>Ngày cập nhật gần nhất :29/01/2026</p>
+</footer>
